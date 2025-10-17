@@ -1,3 +1,4 @@
 # My_First_Code
-This is my first repository
-author=Mangol Dip Sen
+This is my first repository.
+<br>
+Author=Mangol Dip Sen
